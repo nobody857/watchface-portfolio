@@ -5,6 +5,6 @@
 
 实际测试机型：填写你的手表型号
 
-![月兔快递表盘运行截图](./preview.png)
+![月兔快递表盘运行截图](./moon-rabbit-watch-gt-design.png)
 
-[查看表盘成品包](./moon-rabbit.rpk)
+[查看表盘成品包](./moon-rabbit-watch-gt-0.1.0-debug.rpk)
