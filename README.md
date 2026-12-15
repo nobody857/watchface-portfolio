@@ -3,7 +3,7 @@
 
 每 15 分钟翻一格，一小时读完一则四格漫画。
 
-实际测试机型：填写你的手表型号
+实际测试机型：vivo watch gt
 
 ![月兔快递表盘运行截图](./moon-rabbit-watch-gt-design.png)
 
